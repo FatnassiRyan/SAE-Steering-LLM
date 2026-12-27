@@ -1,0 +1,201 @@
+{
+  "meta": {
+    "model": "gemma-2-2b",
+    "model_path": "google/gemma-2-2b",
+    "layer": 0,
+    "topk_features": 2,
+    "input": "data/multilingual_data_test_pairs/csv_data_files/vi_ar_100_TK_mixed9_filled.csv",
+    "languages_order": [
+      "en",
+      "es",
+      "fr",
+      "ja",
+      "ko",
+      "pt",
+      "th",
+      "vi",
+      "zh",
+      "ar"
+    ],
+    "selected_feature_indices": {
+      "en": [
+        2007,
+        12046
+      ],
+      "es": [
+        130,
+        1668
+      ],
+      "fr": [
+        130,
+        9335
+      ],
+      "ja": [
+        8736,
+        6025
+      ],
+      "ko": [
+        10292,
+        15242
+      ],
+      "pt": [
+        130,
+        11229
+      ],
+      "th": [
+        10292,
+        3805
+      ],
+      "vi": [
+        15658,
+        13021
+      ],
+      "zh": [
+        14763,
+        12789
+      ],
+      "ar": [
+        6970,
+        10292
+      ]
+    },
+    "task": "binary_lang_a_vs_lang_b"
+  },
+  "variants": {
+    "mix_1_early": {
+      "variant": "mix_1_early",
+      "rows": 100,
+      "token_accuracy": 0.984205508574767,
+      "host_accuracy": 0.9897796146364886,
+      "switch_accuracy": 0.9033333333333334,
+      "balanced_accuracy": 0.9465564739849112,
+      "switch_precision": 0.7963333333333336,
+      "switch_recall": 0.9033333333333334,
+      "switch_f1": 0.8310952380952381,
+      "sentence_exact_match": 0.56,
+      "sentence_switch_span_exact": 0.56,
+      "total_tokens": 4562,
+      "total_switch_tokens": 211
+    },
+    "mix_1_late": {
+      "variant": "mix_1_late",
+      "rows": 100,
+      "token_accuracy": 0.9874869996003199,
+      "host_accuracy": 0.9919601376394579,
+      "switch_accuracy": 0.9191666666666667,
+      "balanced_accuracy": 0.9555634021530621,
+      "switch_precision": 0.8411666666666667,
+      "switch_recall": 0.9191666666666667,
+      "switch_f1": 0.8535634920634922,
+      "sentence_exact_match": 0.57,
+      "sentence_switch_span_exact": 0.57,
+      "total_tokens": 4548,
+      "total_switch_tokens": 198
+    },
+    "mix_1_middle": {
+      "variant": "mix_1_middle",
+      "rows": 100,
+      "token_accuracy": 0.9881097440435103,
+      "host_accuracy": 0.991439995222661,
+      "switch_accuracy": 0.9046666666666667,
+      "balanced_accuracy": 0.9480533309446639,
+      "switch_precision": 0.8063333333333333,
+      "switch_recall": 0.9046666666666667,
+      "switch_f1": 0.8373492063492063,
+      "sentence_exact_match": 0.58,
+      "sentence_switch_span_exact": 0.58,
+      "total_tokens": 4544,
+      "total_switch_tokens": 199
+    },
+    "mix_3_early": {
+      "variant": "mix_3_early",
+      "rows": 100,
+      "token_accuracy": 0.9752671166593981,
+      "host_accuracy": 0.9854432796755545,
+      "switch_accuracy": 0.9063888888888887,
+      "balanced_accuracy": 0.9459160842822218,
+      "switch_precision": 0.916673520923521,
+      "switch_recall": 0.9063888888888887,
+      "switch_f1": 0.8982559428016078,
+      "sentence_exact_match": 0.41,
+      "sentence_switch_span_exact": 0.41,
+      "total_tokens": 4732,
+      "total_switch_tokens": 615
+    },
+    "mix_3_late": {
+      "variant": "mix_3_late",
+      "rows": 100,
+      "token_accuracy": 0.9769722154983446,
+      "host_accuracy": 0.9895541627185556,
+      "switch_accuracy": 0.9054478715728717,
+      "balanced_accuracy": 0.9475010171457136,
+      "switch_precision": 0.9315674603174603,
+      "switch_recall": 0.9054478715728717,
+      "switch_f1": 0.9060482488936852,
+      "sentence_exact_match": 0.43,
+      "sentence_switch_span_exact": 0.43,
+      "total_tokens": 4758,
+      "total_switch_tokens": 643
+    },
+    "mix_3_middle": {
+      "variant": "mix_3_middle",
+      "rows": 100,
+      "token_accuracy": 0.9797734788687142,
+      "host_accuracy": 0.9891949189943999,
+      "switch_accuracy": 0.9142817460317461,
+      "balanced_accuracy": 0.9517383325130732,
+      "switch_precision": 0.9310607448107446,
+      "switch_recall": 0.9142817460317461,
+      "switch_f1": 0.9137241307024584,
+      "sentence_exact_match": 0.42,
+      "sentence_switch_span_exact": 0.42,
+      "total_tokens": 4744,
+      "total_switch_tokens": 629
+    },
+    "mix_5_early": {
+      "variant": "mix_5_early",
+      "rows": 100,
+      "token_accuracy": 0.9649983938739823,
+      "host_accuracy": 0.9788545036804323,
+      "switch_accuracy": 0.909833902208902,
+      "balanced_accuracy": 0.944344202944668,
+      "switch_precision": 0.9271667433873314,
+      "switch_recall": 0.909833902208902,
+      "switch_f1": 0.9077222536461772,
+      "sentence_exact_match": 0.27,
+      "sentence_switch_span_exact": 0.27,
+      "total_tokens": 4887,
+      "total_switch_tokens": 1013
+    },
+    "mix_5_late": {
+      "variant": "mix_5_late",
+      "rows": 100,
+      "token_accuracy": 0.9730236538269784,
+      "host_accuracy": 0.9876816331865933,
+      "switch_accuracy": 0.915666638916639,
+      "balanced_accuracy": 0.9516741360516157,
+      "switch_precision": 0.9540279355147774,
+      "switch_recall": 0.915666638916639,
+      "switch_f1": 0.9274090295775034,
+      "sentence_exact_match": 0.36,
+      "sentence_switch_span_exact": 0.36,
+      "total_tokens": 4901,
+      "total_switch_tokens": 1040
+    },
+    "mix_5_middle": {
+      "variant": "mix_5_middle",
+      "rows": 100,
+      "token_accuracy": 0.9711565138084446,
+      "host_accuracy": 0.9857581358261591,
+      "switch_accuracy": 0.9186598262848261,
+      "balanced_accuracy": 0.9522089810554928,
+      "switch_precision": 0.9468037673111204,
+      "switch_recall": 0.9186598262848261,
+      "switch_f1": 0.9262412955134962,
+      "sentence_exact_match": 0.31,
+      "sentence_switch_span_exact": 0.31,
+      "total_tokens": 4908,
+      "total_switch_tokens": 1029
+    }
+  }
+}
